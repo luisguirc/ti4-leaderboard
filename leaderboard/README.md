@@ -4,7 +4,7 @@
 - [Games](#games)
 - [License](#license)
 
-Last updated 2026-02-20 02:26 UTC.
+Last updated 2026-12-11 22:30 UTC.
 
 # Players
 
@@ -19,25 +19,26 @@ Last updated 2026-02-20 02:26 UTC.
 
 | **Player** | **Games** | **Curr. Rating** | **Avg Rating** | **Avg Pts.** | **Win Rate** | **1st Place** | **2nd Place** | **3rd Place** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Marcio | 5 | 1294 | 1183 | 8.80 | 57% | 60% (3) | 20% (1) | 20% (1) |
-| Nana | 1 | 1119 | 1119 | 9.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
+| Marcio | 8 | 1371 | 1236 | 8.38 | 42% | 50% (4) | 38% (3) | 12% (1) |
+| Luis | 15 | 1201 | 1147 | 8.33 | 24% | 33% (5) | 20% (3) | 33% (5) |
 | Lucas | 1 | 1107 | 1107 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
-| Luis | 11 | 1235 | 1102 | 8.36 | 17% | 27% (3) | 18% (2) | 45% (5) |
 | Giovanna | 2 | 1093 | 1075 | 9.00 | 0% | 0% (0) | 100% (2) | 0% (0) |
-| Alexandre | 6 | 895 | 1073 | 7.33 | 25% | 33% (2) | 17% (1) | 0% (0) |
-| GabrielGodoy | 5 | 1094 | 1047 | 7.40 | 17% | 20% (1) | 20% (1) | 20% (1) |
+| Nana | 2 | 1015 | 1067 | 7.00 | 0% | 0% (0) | 50% (1) | 0% (0) |
+| Alexandre | 7 | 936 | 1053 | 7.00 | 21% | 29% (2) | 14% (1) | 0% (0) |
+| Christopher | 3 | 1082 | 1048 | 7.33 | 0% | 0% (0) | 33% (1) | 33% (1) |
 | Douglas | 1 | 1047 | 1047 | 9.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
+| Matheus | 5 | 1122 | 1043 | 7.20 | 23% | 20% (1) | 0% (0) | 60% (3) |
+| Kendy | 3 | 1096 | 1032 | 6.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
 | Torugo | 1 | 1029 | 1029 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
 | Guilherme | 2 | 1091 | 1022 | 7.00 | 42% | 50% (1) | 0% (0) | 0% (0) |
-| Chris | 1 | 1019 | 1019 | 9.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
-| Kendy | 2 | 974 | 999 | 7.00 | 0% | 0% (0) | 0% (0) | 50% (1) |
-| PedroGodoy | 2 | 981 | 994 | 6.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
-| Matheus | 2 | 963 | 987 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (2) |
+| GabrielGodoy | 7 | 1067 | 1017 | 6.86 | 12% | 14% (1) | 29% (2) | 14% (1) |
+| PedroGodoy | 4 | 910 | 996 | 5.50 | 0% | 0% (0) | 0% (0) | 25% (1) |
 | Hiago | 1 | 947 | 947 | 6.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Jean | 1 | 945 | 945 | 7.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
-| Nathan | 3 | 848 | 936 | 5.67 | 0% | 0% (0) | 0% (0) | 33% (1) |
+| Nathan | 4 | 846 | 913 | 5.00 | 0% | 0% (0) | 0% (0) | 25% (1) |
+| Bruno | 1 | 884 | 884 | 3.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Felipe | 1 | 881 | 881 | 5.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
-| Jota | 2 | 849 | 875 | 2.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
+| Jota | 2 | 844 | 873 | 2.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Luana | 2 | 820 | 859 | 6.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 
 Average victory points per game are adjusted relative to 10-point games, and effective win rates are calculated relative to 6-player games.
@@ -79,30 +80,35 @@ Effective win rates are calculated relative to 6-player games.
 
 | **Faction** | **Games** | **Curr. Rating** | **Avg Rating** | **Avg Pts.** | **Win Rate** | **1st Place** | **2nd Place** | **3rd Place** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Crimson Rebellion | 1 | 1165 | 1165 | 10.00 | 117% | 100% (1) | 0% (0) | 0% (0) |
+| Embers of Muaat | 3 | 1210 | 1140 | 9.33 | 56% | 67% (2) | 33% (1) | 0% (0) |
 | Naalu Collective | 2 | 1160 | 1137 | 10.00 | 67% | 100% (2) | 0% (0) | 0% (0) |
-| Naaz-Rokha Alliance | 1 | 1116 | 1116 | 10.00 | 100% | 100% (1) | 0% (0) | 0% (0) |
+| Ral-Nel Consortium | 3 | 1153 | 1132 | 8.00 | 17% | 33% (1) | 67% (2) | 0% (0) |
 | L1z1x Mindnet | 1 | 1112 | 1112 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
-| Embers of Muaat | 2 | 1145 | 1104 | 9.00 | 42% | 50% (1) | 50% (1) | 0% (0) |
+| Emirates of Hacan | 3 | 1156 | 1103 | 7.33 | 33% | 33% (1) | 0% (0) | 67% (2) |
 | Yin Brotherhood | 1 | 1100 | 1100 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
-| Universities of Jol-Nar | 2 | 1104 | 1083 | 8.50 | 0% | 0% (0) | 100% (2) | 0% (0) |
-| Ral-Nel Consortium | 1 | 1055 | 1055 | 10.00 | 50% | 100% (1) | 0% (0) | 0% (0) |
-| Arborec | 2 | 989 | 1047 | 7.00 | 42% | 50% (1) | 0% (0) | 0% (0) |
+| Universities of Jol-Nar | 4 | 1058 | 1071 | 7.00 | 0% | 0% (0) | 50% (2) | 0% (0) |
+| Arborec | 3 | 1116 | 1070 | 7.00 | 28% | 33% (1) | 33% (1) | 0% (0) |
+| Naaz-Rokha Alliance | 3 | 975 | 1070 | 6.67 | 33% | 33% (1) | 0% (0) | 33% (1) |
+| A Sickening Lurch | 1 | 1061 | 1061 | 10.00 | 50% | 100% (1) | 0% (0) | 0% (0) |
 | Sardakk N'orr | 2 | 1057 | 1034 | 7.50 | 0% | 0% (0) | 50% (1) | 50% (1) |
 | Argent Flight | 1 | 1021 | 1021 | 8.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
 | Nomad | 1 | 1016 | 1016 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
-| Titans of Ul | 1 | 1012 | 1012 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| Emirates of Hacan | 1 | 1003 | 1003 | 6.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
 | Mahact Gene-Sorcerers | 1 | 1003 | 1003 | 8.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
+| El Nen Janovet | 1 | 1003 | 1003 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
 | Vuil'raith Cabal | 3 | 974 | 993 | 6.67 | 0% | 0% (0) | 33% (1) | 0% (0) |
+| Titans of Ul | 2 | 955 | 984 | 6.50 | 0% | 0% (0) | 0% (0) | 50% (1) |
 | Ghosts of Creuss | 3 | 901 | 976 | 7.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
 | Mentak Coalition | 1 | 968 | 968 | 8.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
-| Barony of Letnev | 2 | 962 | 957 | 4.50 | 0% | 0% (0) | 0% (0) | 0% (0) |
-| Clan of Saar | 1 | 956 | 956 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| Federation of Sol | 7 | 772 | 955 | 7.29 | 21% | 29% (2) | 14% (1) | 14% (1) |
+| Barony of Letnev | 3 | 952 | 956 | 4.67 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Yssaril Tribes | 2 | 1006 | 946 | 7.50 | 0% | 0% (0) | 50% (1) | 0% (0) |
 | Xxcha Kingdom | 7 | 1134 | 944 | 7.00 | 14% | 14% (1) | 29% (2) | 0% (0) |
-| Deepwrought Scholarate | 1 | 932 | 932 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| Empyrean | 3 | 938 | 913 | 7.67 | 0% | 0% (0) | 33% (1) | 33% (1) |
+| Deepwrought Scholarate | 1 | 940 | 940 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
+| Il Na Viroset | 1 | 939 | 939 | 6.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
+| Federation of Sol | 9 | 769 | 923 | 6.78 | 17% | 22% (2) | 11% (1) | 22% (2) |
+| Empyrean | 3 | 945 | 915 | 7.67 | 0% | 0% (0) | 33% (1) | 33% (1) |
+| Clan of Saar | 3 | 830 | 901 | 5.00 | 0% | 0% (0) | 0% (0) | 33% (1) |
+| Council Keleres | 1 | 878 | 878 | 3.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Nekro Virus | 2 | 800 | 840 | 2.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 
 Average victory points per game are adjusted relative to 10-point games, and effective win rates are calculated relative to 6-player games.
@@ -147,8 +153,12 @@ Effective win rates are calculated relative to 6-player games.
 
 | **Game** | **Date** | **Mode** | **Points** | **Players** | **Results** |
 | :---: | :---: | :---: | :---: | :---: | :--- |
-| 11 | 2026-02-16 | Free-for-All | 10 | 3 | 12h06m, 1st Luis 10 Ral-Nel Consortium, 2nd Chris 9 Empyrean, 3rd Matheus 7 Deepwrought Scholarate |
-| 10 | 2025-12-20 | Free-for-All | 10 | 5 | 9h52m, 1st Marcio 10 Yin Brotherhood, 2nd Luis 8 Sardakk N'orr, 3rd GabrielGodoy 8 Empyrean, 4th PedroGodoy 7 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
+| 15 | 2026-06-05 | Free-for-All | 10 | 3 | 8h10m, 1st Marcio 10 A Sickening Lurch, 2nd Luis 8 El Nen Janovet, 3rd Matheus 6 Il Na Viroset |
+| 14 | 2026-05-23 | Free-for-All | 10 | 7 | 10h05m, 1st Matheus 10 Crimson Rebellion, 2nd Marcio 7 Arborec, 3rd Kendy 6 Emirates of Hacan, 4th Christopher 6 Universities of Jol-Nar, 5th Luis 5 Barony of Letnev, 6th Nana 5 Naaz-Rokha Alliance, 7th Bruno 3 Federation of Sol |
+| 13 | 2026-03-20 | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Embers of Muaat, 2nd GabrielGodoy 8 Ral-Nel Consortium, 3rd Christopher 7 Federation of Sol, 4th Matheus 6 Titans of Ul, 5th PedroGodoy 5 Clan of Saar |
+| 12 | 2026-02-16 | Free-for-All | 10 | 3 | 12h06m, 1st Luis 10 Ral-Nel Consortium, 2nd Christopher 9 Empyrean, 3rd Matheus 7 Deepwrought Scholarate |
+| 11 | 2025-12-20 | Free-for-All | 10 | 5 | 9h52m, 1st Marcio 10 Yin Brotherhood, 2nd Luis 8 Sardakk N'orr, 3rd GabrielGodoy 8 Empyrean, 4th PedroGodoy 7 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
+| 10 | 2025-12-13 | Free-for-All | 10 | 6 | 7h29m, 1st Luis 10 Emirates of Hacan, 2nd Marcio 6 Ral-Nel Consortium, 3rd PedroGodoy 5 Naaz-Rokha Alliance, 4th Alexandre 5 Universities of Jol-Nar, 5th Nathan 3 Clan of Saar, 6th GabrielGodoy 3 Council Keleres |
 | 9 | 2025-10-19 | Free-for-All | 10 | 6 | 9h09m, 1st Marcio 10 Naaz-Rokha Alliance, 2nd Nana 9 Yssaril Tribes, 3rd Luis 8 Argent Flight, 4th GabrielGodoy 8 Mentak Coalition, 5th Kendy 8 Ghosts of Creuss, 6th Alexandre 8 Federation of Sol |
 | 8 | 2025-09-14 | Free-for-All | 10 | 3 | 6h24m, 1st Luis 10 Naalu Collective, 2nd Torugo 8 Nomad, 3rd Marcio 7 Ghosts of Creuss |
 | 7 | 2025-05-02 | Free-for-All | 10 | 6 | 9h38m, 1st Marcio 10 Xxcha Kingdom, 2nd GabrielGodoy 9 Vuil'raith Cabal, 3rd Luis 8 Ghosts of Creuss, 4th PedroGodoy 5 Barony of Letnev, 5th Alexandre 4 Arborec, 6th Nathan 3 Federation of Sol |

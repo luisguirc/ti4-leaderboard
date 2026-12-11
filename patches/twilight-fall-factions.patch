@@ -1,0 +1,28 @@
+diff --git a/source/FactionName.hpp b/source/FactionName.hpp
+index cf51ce8..fed1070 100644
+--- a/source/FactionName.hpp
++++ b/source/FactionName.hpp
+@@ -37,2 +37,5 @@ enum class FactionName : int8_t {
+   Firmament,
++  ASickeningLurch,
++  ElNenJanovet,
++  IlNaViroset,
+   Custom,
+@@ -72,2 +75,5 @@ const std::unordered_map<FactionName, std::string> labels<FactionName>{
+     {FactionName::Firmament,            "Firmament"            },
++    {FactionName::ASickeningLurch,      "A Sickening Lurch"      },
++    {FactionName::ElNenJanovet,         "El Nen Janovet"         },
++    {FactionName::IlNaViroset,          "Il Na Viroset"          },
+     {FactionName::Custom,               "Custom"                 },
+@@ -107,2 +113,5 @@ const std::unordered_map<std::string, FactionName> spellings<FactionName>{
+     {"Firmament",               FactionName::Firmament           },
++    {"A Sickening Lurch",       FactionName::ASickeningLurch      },
++    {"El Nen Janovet",          FactionName::ElNenJanovet         },
++    {"Il Na Viroset",           FactionName::IlNaViroset          },
+     {"Custom",                  FactionName::Custom              },
+@@ -147,2 +156,5 @@ const std::set<FactionName, std::less<FactionName>> FactionNames{
+     FactionName::Firmament,
++    FactionName::ASickeningLurch,
++    FactionName::ElNenJanovet,
++    FactionName::IlNaViroset,
+ };
