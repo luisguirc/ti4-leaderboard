@@ -1,6 +1,27 @@
+2026-06-05 free-for-all 10 8h10m
+1st Marcio 10 A Sickening Lurch
+2nd Luis 8 El Nen Janovet
+3rd Matheus 6 Il Na Viroset
+
+2026-05-23 free-for-all 10 10h05m
+1st Matheus 10 Crimson Rebellion
+2nd Marcio 7 Arborec
+3rd Kendy 6 Emirates of Hacan
+4th Christopher 6 Universities of Jol-Nar
+5th Luis 5 Barony of Letnev
+6th Nana 5 Naaz-Rokha Alliance
+7th Bruno 3 Federation of Sol
+
+2026-03-20 free-for-all 10 8h12m
+1st Luis 10 Embers of Muaat
+2nd GabrielGodoy 8 Ral-Nel Consortium
+3rd Christopher 7 Federation of Sol
+4th Matheus 6 Titans of Ul
+5th PedroGodoy 5 Clan of Saar
+
 2026-02-16 free-for-all 10 12h06m
 1st Luis 10 Ral-Nel Consortium
-2nd Chris 9 Empyrean
+2nd Christopher 9 Empyrean
 3rd Matheus 7 Deepwrought Scholarate
 
 2025-12-20 free-for-all 10 9h52m
@@ -9,6 +30,14 @@
 3rd GabrielGodoy 8 Empyrean
 4th PedroGodoy 7 Vuil'raith Cabal
 5th Jota 2 Nekro Virus
+
+2025-12-13 free-for-all 10 7h29m
+1st Luis 10 Emirates of Hacan
+2nd Marcio 6 Ral-Nel Consortium
+3rd PedroGodoy 5 Naaz-Rokha Alliance
+4th Alexandre 5 Universities of Jol-Nar
+5th Nathan 3 Clan of Saar
+6th GabrielGodoy 3 Council Keleres
 
 2025-10-19 free-for-all 10 9h09m
 1st Marcio 10 Naaz-Rokha Alliance

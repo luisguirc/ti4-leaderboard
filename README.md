@@ -6,4 +6,11 @@ Se você quiser adicionar jogos ao leaderboard, posso te adicionar como colabora
 
 Caso você queira, também pode fazer um fork desse projeto, e preencher com os dados do seu grupo. Posso ajudar a configurar ;)
 
+Os workflows usam o gerador `luisguirc/ti4-echelon` no commit
+`f0b44eeedce6cf2c590ab5989567df459d83bf3c`, com o patch
+`patches/twilight-fall-factions.patch` para reconhecer as facções de Twilight's
+Fall presentes nos jogos. Ao gerar localmente, aplique o patch no checkout do
+gerador antes de compilar. As fontes e os critérios da importação mais recente
+estão em [imports/2026-12-11.md](imports/2026-12-11.md).
+
 This work is maintained by Alexandre Coderre-Chabot (https://github.com/acodcha) and licensed under the MIT License. For more details, see the `LICENSE` file or https://mit-license.org. This work is based on the Twilight Imperium 4th Edition board game by Fantasy Flight Games. The contents, copyrights, and trademarks of everything involving Twilight Imperium 4th Edition are exclusively held by Fantasy Flight Games; I make no claim to any of these in any way.

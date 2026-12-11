@@ -1,0 +1,44 @@
+diff --git a/source/FactionName.hpp b/source/FactionName.hpp
+index cf51ce8..fed1070 100644
+--- a/source/FactionName.hpp
++++ b/source/FactionName.hpp
+@@ -35,6 +35,9 @@ enum class FactionName : int8_t {
+   DeepwroughtScholarate,
+   CrimsonRebellion,
+   Firmament,
++  ASickeningLurch,
++  ElNenJanovet,
++  IlNaViroset,
+   Custom,
+ };
+ 
+@@ -70,6 +73,9 @@ const std::unordered_map<FactionName, std::string> labels<FactionName>{
+     {FactionName::DeepwroughtScholarate,"Deepwrought Scholarate" },
+     {FactionName::CrimsonRebellion,     "Crimson Rebellion"      },
+     {FactionName::Firmament,            "Firmament"            },
++    {FactionName::ASickeningLurch,      "A Sickening Lurch"      },
++    {FactionName::ElNenJanovet,         "El Nen Janovet"         },
++    {FactionName::IlNaViroset,          "Il Na Viroset"          },
+     {FactionName::Custom,               "Custom"                 },
+ };
+ 
+@@ -105,6 +111,9 @@ const std::unordered_map<std::string, FactionName> spellings<FactionName>{
+     {"Deepwrought Scholarate",  FactionName::DeepwroughtScholarate },
+     {"Crimson Rebellion",       FactionName::CrimsonRebellion    },
+     {"Firmament",               FactionName::Firmament           },
++    {"A Sickening Lurch",       FactionName::ASickeningLurch      },
++    {"El Nen Janovet",          FactionName::ElNenJanovet         },
++    {"Il Na Viroset",           FactionName::IlNaViroset          },
+     {"Custom",                  FactionName::Custom              },
+ };
+ 
+@@ -145,6 +154,9 @@ const std::set<FactionName, std::less<FactionName>> FactionNames{
+     FactionName::DeepwroughtScholarate,
+     FactionName::CrimsonRebellion,
+     FactionName::Firmament,
++    FactionName::ASickeningLurch,
++    FactionName::ElNenJanovet,
++    FactionName::IlNaViroset,
+ };
+ 
+ std::size_t number_of_non_custom_factions(

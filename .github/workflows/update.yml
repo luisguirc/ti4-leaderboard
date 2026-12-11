@@ -23,7 +23,12 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-    - name: configure generator
+    - name: apply Twilight's Fall faction patch
+      run: |
+        git -C generator checkout f0b44eeedce6cf2c590ab5989567df459d83bf3c
+        git -C generator apply ../patches/twilight-fall-factions.patch
+
+    - name: configure generator build
       run: cd generator && mkdir -p build && cd build && cmake ..
 
     - name: build generator
