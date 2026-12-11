@@ -1,0 +1,249 @@
+diff --git a/source/Game.hpp b/source/Game.hpp
+index 6547df9..3b56987 100644
+--- a/source/Game.hpp
++++ b/source/Game.hpp
+@@ -4,2 +4,3 @@
+ #include "Duration.hpp"
++#include "GameCategory.hpp"
+ #include "GameMode.hpp"
+@@ -57,2 +58,6 @@ public:
+ 
++  constexpr GameCategory category() const noexcept {
++    return category_;
++  }
++
+   std::optional<Duration> duration() const noexcept {
+@@ -201,3 +206,4 @@ public:
+     std::string text{
+-        date_.print() + ", " + label(mode_) + ", " + victory_point_goal_.print()
++        date_.print() + ", " + label(mode_) + ", " + label(category_) + ", "
++        + victory_point_goal_.print()
+         + " Victory Points, " + std::to_string(participants_.size())
+@@ -229,2 +235,4 @@ private:
+ 
++  GameCategory category_{GameCategory::ProphecyOfKings};
++
+   std::optional<Duration> duration_;
+@@ -271,6 +279,6 @@ private:
+   void initialize_header(const std::string& line) {
+-    // The line is expected to read: "<date> <game-mode> <victory-points-goal>
+-    // <duration>" The duration is optional.
++    // <date> <game-mode> <victory-points-goal> [<duration>] [category=<slug>]
++    // Legacy headers without a category default to Prophecy of Kings.
+     const std::vector<std::string> words{split_by_whitespace(line)};
+-    if (words.size() == 3 || words.size() == 4) {
++    if (words.size() >= 3 && words.size() <= 5) {
+       date_ = {words[0]};
+@@ -278,3 +286,3 @@ private:
+       if (!optional_mode.has_value()) {
+-        error("'" + words[2]
++        error("'" + words[1]
+               + "' is not a valid game mode for the game played on "
+@@ -289,7 +297,27 @@ private:
+       }
+-      if (words.size() == 4) {
+-        duration_ = {words[3]};
++      std::size_t next_word = 3;
++      if (next_word < words.size()
++          && words[next_word].rfind("category=", 0) != 0) {
++        duration_ = {words[next_word++]};
++      }
++      if (next_word < words.size()) {
++        const std::string& category_word = words[next_word++];
++        const std::optional<GameCategory> category{
++            category_word.rfind("category=", 0) == 0
++                ? type<GameCategory>(category_word.substr(9))
++                : std::nullopt};
++        if (!category.has_value()) {
++          error("'" + category_word
++                + "' is not a valid category for the game played on "
++                + date_.print() + ". Expected category=prophecy-of-kings, "
++                + "category=thunders-edge, or category=twilights-fall.");
++        }
++        category_ = category.value();
++      }
++      if (next_word != words.size()) {
++        error("Unexpected header fields for the game played on "
++              + date_.print() + ".");
+       }
+     } else {
+-      error("'" + line + "' does not contain a date, a game mode, a number of victory points, and an optional duration.");
++      error("'" + line + "' must contain a date, a game mode, a number of victory points, an optional duration, and an optional category.");
+     }
+diff --git a/source/GameCategory.hpp b/source/GameCategory.hpp
+new file mode 100644
+index 0000000..a824f24
+--- /dev/null
++++ b/source/GameCategory.hpp
+@@ -0,0 +1,27 @@
++#pragma once
++
++#include "Base.hpp"
++
++namespace TI4Echelon {
++
++enum class GameCategory : int8_t {
++  ProphecyOfKings,
++  ThundersEdge,
++  TwilightsFall,
++};
++
++template <>
++const std::unordered_map<GameCategory, std::string> labels<GameCategory>{
++    {GameCategory::ProphecyOfKings, "Prophecy of Kings"},
++    {GameCategory::ThundersEdge, "Thunder's Edge"},
++    {GameCategory::TwilightsFall, "Twilight's Fall"},
++};
++
++template <>
++const std::unordered_map<std::string, GameCategory> spellings<GameCategory>{
++    {"prophecy-of-kings", GameCategory::ProphecyOfKings},
++    {"thunders-edge", GameCategory::ThundersEdge},
++    {"twilights-fall", GameCategory::TwilightsFall},
++};
++
++}  // namespace TI4Echelon
+diff --git a/source/GameMode.hpp b/source/GameMode.hpp
+index 864233f..f55c69b 100644
+--- a/source/GameMode.hpp
++++ b/source/GameMode.hpp
+@@ -14,3 +14,3 @@ const std::unordered_map<GameMode, std::string> labels<GameMode>{
+     {GameMode::FreeForAll, "Free-for-All"},
+-    {GameMode::Teams,      "Teams"       },
++    {GameMode::Teams,      "Alliance"    },
+ };
+@@ -23,2 +23,4 @@ const std::unordered_map<std::string, GameMode> spellings<GameMode>{
+     {"teams",        GameMode::Teams     },
++    {"Alliance",     GameMode::Teams     },
++    {"alliance",     GameMode::Teams     },
+ };
+diff --git a/source/Games.hpp b/source/Games.hpp
+index 5036083..33e5be6 100644
+--- a/source/Games.hpp
++++ b/source/Games.hpp
+@@ -29,12 +29,14 @@ public:
+     }
+-    std::sort(data_.begin(), data_.end(), Game::sort());
+-    for (std::size_t index = 0; index < data_.size(); ++index) {
+-      data_[index].set_index(data_.size() - 1 - index);
+-    }
+-    duration_versus_number_of_players_.initialize_linear_regression();
+-    message(
+-        "Read " + std::to_string(data_.size()) + " games from the games file:");
+-    for (const Game& game : data_) {
+-      message("- " + game.print() + ".");
++    initialize();
++  }
++
++  /// \brief Copy games excluding one category, with fresh chronological indices.
++  Games(const Games& source, const GameCategory excluded_category) {
++    for (const Game& game : source) {
++      if (game.category() != excluded_category) {
++        data_.push_back(game);
++        duration_versus_number_of_players_.insert(data_.back());
++      }
+     }
++    initialize();
+   }
+@@ -105,2 +107,14 @@ private:
+ 
++  void initialize() {
++    std::sort(data_.begin(), data_.end(), Game::sort());
++    for (std::size_t index = 0; index < data_.size(); ++index) {
++      data_[index].set_index(data_.size() - 1 - index);
++    }
++    duration_versus_number_of_players_.initialize_linear_regression();
++    message("Prepared " + std::to_string(data_.size()) + " games:");
++    for (const Game& game : data_) {
++      message("- " + game.print() + ".");
++    }
++  }
++
+ };  // class Games
+diff --git a/source/Leaderboard.hpp b/source/Leaderboard.hpp
+index db19ea4..36577e7 100644
+--- a/source/Leaderboard.hpp
++++ b/source/Leaderboard.hpp
+@@ -16,3 +16,4 @@ public:
+   Leaderboard(const std::filesystem::path& directory, const Games& games,
+-              const Players& players, const Factions& factions) {
++              const Players& players, const Factions& factions,
++              const Games& rated_games) {
+     if (!directory.empty()) {
+@@ -21,3 +22,3 @@ public:
+       write_faction_data_files(directory, factions);
+-      write_duration_data_files(directory, games);
++      write_duration_data_files(directory, rated_games);
+       write_leaderboard_file(directory, games, players, factions);
+@@ -25,3 +26,3 @@ public:
+       write_faction_plot_configuration_files(directory, factions);
+-      write_duration_plot_configuration_file(directory, games);
++      write_duration_plot_configuration_file(directory, rated_games);
+       generate_player_plots(directory);
+diff --git a/source/LeaderboardFileWriter.hpp b/source/LeaderboardFileWriter.hpp
+index 2c0a92c..8817809 100644
+--- a/source/LeaderboardFileWriter.hpp
++++ b/source/LeaderboardFileWriter.hpp
+@@ -16,3 +16,3 @@ public:
+     : MarkdownFileWriter(directory / Path::LeaderboardFileName) {
+-    introduction();
++    introduction(games);
+     players_section(players);
+@@ -44,3 +44,3 @@ private:
+ 
+-  void introduction() noexcept {
++  void introduction(const Games& games) noexcept {
+     list(link(section_title_players_) + ": "
+@@ -74,2 +74,11 @@ private:
+     line("Last updated " + current_utc_date_and_time() + ".");
++    blank_line();
++    const std::size_t excluded_games = std::count_if(
++        games.begin(), games.end(), [](const Game& game) {
++          return game.category() == GameCategory::TwilightsFall;
++        });
++    line("Ratings, player and faction statistics, and graphs use "
++         + std::to_string(games.size() - excluded_games)
++         + " non-Twilight's Fall games. All " + std::to_string(games.size())
++         + " games are listed in the Games table.");
+   }
+@@ -366,6 +375,7 @@ private:
+     table_.insert_column("Date", Alignment::Center);     // Column index 1
+-    table_.insert_column("Mode", Alignment::Center);     // Column index 2
+-    table_.insert_column("Points", Alignment::Center);   // Column index 3
+-    table_.insert_column("Players", Alignment::Center);  // Column index 4
+-    table_.insert_column("Results", Alignment::Left);    // Column index 5
++    table_.insert_column("Category", Alignment::Center); // Column index 2
++    table_.insert_column("Mode", Alignment::Center);     // Column index 3
++    table_.insert_column("Points", Alignment::Center);   // Column index 4
++    table_.insert_column("Players", Alignment::Center);  // Column index 5
++    table_.insert_column("Results", Alignment::Left);    // Column index 6
+     for (const Game& game : games) {
+@@ -373,6 +383,7 @@ private:
+       table_.column(1).insert_row(game.date());
+-      table_.column(2).insert_row(game.mode());
+-      table_.column(3).insert_row(game.victory_point_goal());
+-      table_.column(4).insert_row(game.participants().size());
+-      table_.column(5).insert_row(
++      table_.column(2).insert_row(label(game.category()));
++      table_.column(3).insert_row(game.mode());
++      table_.column(4).insert_row(game.victory_point_goal());
++      table_.column(5).insert_row(game.participants().size());
++      table_.column(6).insert_row(
+           (game.duration().has_value() ?
+diff --git a/source/Main.cpp b/source/Main.cpp
+index e3ebc30..22c3445 100644
+--- a/source/Main.cpp
++++ b/source/Main.cpp
+@@ -6,6 +6,9 @@ int main(int argc, char* argv[]) {
+   const TI4Echelon::Games games{instructions.games_file()};
+-  const TI4Echelon::Players players{games};
+-  const TI4Echelon::Factions factions{games};
++  const TI4Echelon::Games rated_games{
++      games, TI4Echelon::GameCategory::TwilightsFall};
++  const TI4Echelon::Players players{rated_games};
++  const TI4Echelon::Factions factions{rated_games};
+   const TI4Echelon::Leaderboard leaderboard{
+-      instructions.leaderboard_directory(), games, players, factions};
++      instructions.leaderboard_directory(), games, players, factions,
++      rated_games};
+   TI4Echelon::message("End of " + TI4Echelon::Program::Title + ".");

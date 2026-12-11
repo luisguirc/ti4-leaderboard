@@ -4,7 +4,9 @@
 - [Games](#games)
 - [License](#license)
 
-Last updated 2026-12-11 22:30 UTC.
+Last updated 2026-12-11 22:45 UTC.
+
+Ratings, player and faction statistics, and graphs use 14 non-Twilight's Fall games. All 15 games are listed in the Games table.
 
 # Players
 
@@ -19,17 +21,17 @@ Last updated 2026-12-11 22:30 UTC.
 
 | **Player** | **Games** | **Curr. Rating** | **Avg Rating** | **Avg Pts.** | **Win Rate** | **1st Place** | **2nd Place** | **3rd Place** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Marcio | 8 | 1371 | 1236 | 8.38 | 42% | 50% (4) | 38% (3) | 12% (1) |
-| Luis | 15 | 1201 | 1147 | 8.33 | 24% | 33% (5) | 20% (3) | 33% (5) |
+| Marcio | 7 | 1336 | 1216 | 8.14 | 40% | 43% (3) | 43% (3) | 14% (1) |
+| Luis | 14 | 1188 | 1143 | 8.36 | 26% | 36% (5) | 14% (2) | 36% (5) |
 | Lucas | 1 | 1107 | 1107 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
 | Giovanna | 2 | 1093 | 1075 | 9.00 | 0% | 0% (0) | 100% (2) | 0% (0) |
 | Nana | 2 | 1015 | 1067 | 7.00 | 0% | 0% (0) | 50% (1) | 0% (0) |
 | Alexandre | 7 | 936 | 1053 | 7.00 | 21% | 29% (2) | 14% (1) | 0% (0) |
 | Christopher | 3 | 1082 | 1048 | 7.33 | 0% | 0% (0) | 33% (1) | 33% (1) |
 | Douglas | 1 | 1047 | 1047 | 9.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
-| Matheus | 5 | 1122 | 1043 | 7.20 | 23% | 20% (1) | 0% (0) | 60% (3) |
 | Kendy | 3 | 1096 | 1032 | 6.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
 | Torugo | 1 | 1029 | 1029 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
+| Matheus | 4 | 1169 | 1023 | 7.50 | 29% | 25% (1) | 0% (0) | 50% (2) |
 | Guilherme | 2 | 1091 | 1022 | 7.00 | 42% | 50% (1) | 0% (0) | 0% (0) |
 | GabrielGodoy | 7 | 1067 | 1017 | 6.86 | 12% | 14% (1) | 29% (2) | 14% (1) |
 | PedroGodoy | 4 | 910 | 996 | 5.50 | 0% | 0% (0) | 0% (0) | 25% (1) |
@@ -90,12 +92,10 @@ Effective win rates are calculated relative to 6-player games.
 | Universities of Jol-Nar | 4 | 1058 | 1071 | 7.00 | 0% | 0% (0) | 50% (2) | 0% (0) |
 | Arborec | 3 | 1116 | 1070 | 7.00 | 28% | 33% (1) | 33% (1) | 0% (0) |
 | Naaz-Rokha Alliance | 3 | 975 | 1070 | 6.67 | 33% | 33% (1) | 0% (0) | 33% (1) |
-| A Sickening Lurch | 1 | 1061 | 1061 | 10.00 | 50% | 100% (1) | 0% (0) | 0% (0) |
 | Sardakk N'orr | 2 | 1057 | 1034 | 7.50 | 0% | 0% (0) | 50% (1) | 50% (1) |
 | Argent Flight | 1 | 1021 | 1021 | 8.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
 | Nomad | 1 | 1016 | 1016 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
 | Mahact Gene-Sorcerers | 1 | 1003 | 1003 | 8.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| El Nen Janovet | 1 | 1003 | 1003 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
 | Vuil'raith Cabal | 3 | 974 | 993 | 6.67 | 0% | 0% (0) | 33% (1) | 0% (0) |
 | Titans of Ul | 2 | 955 | 984 | 6.50 | 0% | 0% (0) | 0% (0) | 50% (1) |
 | Ghosts of Creuss | 3 | 901 | 976 | 7.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
@@ -104,7 +104,6 @@ Effective win rates are calculated relative to 6-player games.
 | Yssaril Tribes | 2 | 1006 | 946 | 7.50 | 0% | 0% (0) | 50% (1) | 0% (0) |
 | Xxcha Kingdom | 7 | 1134 | 944 | 7.00 | 14% | 14% (1) | 29% (2) | 0% (0) |
 | Deepwrought Scholarate | 1 | 940 | 940 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| Il Na Viroset | 1 | 939 | 939 | 6.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
 | Federation of Sol | 9 | 769 | 923 | 6.78 | 17% | 22% (2) | 11% (1) | 22% (2) |
 | Empyrean | 3 | 945 | 915 | 7.67 | 0% | 0% (0) | 33% (1) | 33% (1) |
 | Clan of Saar | 3 | 830 | 901 | 5.00 | 0% | 0% (0) | 0% (0) | 33% (1) |
@@ -151,23 +150,23 @@ Effective win rates are calculated relative to 6-player games.
 
 # Games
 
-| **Game** | **Date** | **Mode** | **Points** | **Players** | **Results** |
-| :---: | :---: | :---: | :---: | :---: | :--- |
-| 15 | 2026-06-05 | Free-for-All | 10 | 3 | 8h10m, 1st Marcio 10 A Sickening Lurch, 2nd Luis 8 El Nen Janovet, 3rd Matheus 6 Il Na Viroset |
-| 14 | 2026-05-23 | Free-for-All | 10 | 7 | 10h05m, 1st Matheus 10 Crimson Rebellion, 2nd Marcio 7 Arborec, 3rd Kendy 6 Emirates of Hacan, 4th Christopher 6 Universities of Jol-Nar, 5th Luis 5 Barony of Letnev, 6th Nana 5 Naaz-Rokha Alliance, 7th Bruno 3 Federation of Sol |
-| 13 | 2026-03-20 | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Embers of Muaat, 2nd GabrielGodoy 8 Ral-Nel Consortium, 3rd Christopher 7 Federation of Sol, 4th Matheus 6 Titans of Ul, 5th PedroGodoy 5 Clan of Saar |
-| 12 | 2026-02-16 | Free-for-All | 10 | 3 | 12h06m, 1st Luis 10 Ral-Nel Consortium, 2nd Christopher 9 Empyrean, 3rd Matheus 7 Deepwrought Scholarate |
-| 11 | 2025-12-20 | Free-for-All | 10 | 5 | 9h52m, 1st Marcio 10 Yin Brotherhood, 2nd Luis 8 Sardakk N'orr, 3rd GabrielGodoy 8 Empyrean, 4th PedroGodoy 7 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
-| 10 | 2025-12-13 | Free-for-All | 10 | 6 | 7h29m, 1st Luis 10 Emirates of Hacan, 2nd Marcio 6 Ral-Nel Consortium, 3rd PedroGodoy 5 Naaz-Rokha Alliance, 4th Alexandre 5 Universities of Jol-Nar, 5th Nathan 3 Clan of Saar, 6th GabrielGodoy 3 Council Keleres |
-| 9 | 2025-10-19 | Free-for-All | 10 | 6 | 9h09m, 1st Marcio 10 Naaz-Rokha Alliance, 2nd Nana 9 Yssaril Tribes, 3rd Luis 8 Argent Flight, 4th GabrielGodoy 8 Mentak Coalition, 5th Kendy 8 Ghosts of Creuss, 6th Alexandre 8 Federation of Sol |
-| 8 | 2025-09-14 | Free-for-All | 10 | 3 | 6h24m, 1st Luis 10 Naalu Collective, 2nd Torugo 8 Nomad, 3rd Marcio 7 Ghosts of Creuss |
-| 7 | 2025-05-02 | Free-for-All | 10 | 6 | 9h38m, 1st Marcio 10 Xxcha Kingdom, 2nd GabrielGodoy 9 Vuil'raith Cabal, 3rd Luis 8 Ghosts of Creuss, 4th PedroGodoy 5 Barony of Letnev, 5th Alexandre 4 Arborec, 6th Nathan 3 Federation of Sol |
-| 6 | 2025-04-19 | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Arborec, 2nd Marcio 7 Xxcha Kingdom, 3rd Kendy 6 Emirates of Hacan, 4th Alexandre 4 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
-| 5 | 2025-03-04 | Free-for-All | 10 | 5 | 9h43m, 1st Lucas 10 Embers of Muaat, 2nd Giovanna 9 Federation of Sol, 3rd Luis 8 Mahact Gene-Sorcerers, 4th Hiago 6 Xxcha Kingdom, 5th Luana 6 Empyrean |
-| 4 | 2024-12-22 | Free-for-All | 10 | 4 | 7h27m, 1st Alexandre 10 Federation of Sol, 2nd Douglas 9 Xxcha Kingdom, 3rd Luis 7 Clan of Saar, 4th Nathan 6 Federation of Sol |
-| 3 | 2024-10-19 | Free-for-All | 10 | 5 | 10h46m, 1st GabrielGodoy 10 Naalu Collective, 2nd Giovanna 9 Universities of Jol-Nar, 3rd Luis 7 Titans of Ul, 4th Jean 7 Xxcha Kingdom, 5th Felipe 5 Federation of Sol |
-| 2 | 2024-02-17 | Free-for-All | 10 | 5 | 8h54m, 1st Guilherme 10 L1z1x Mindnet, 2nd Alexandre 8 Universities of Jol-Nar, 3rd Nathan 8 Federation of Sol, 4th Luis 8 Xxcha Kingdom, 5th Luana 6 Yssaril Tribes |
-| 1 | 2023-12-23 | Free-for-All | 10 | 5 | 8h39m, 1st Alexandre 10 Federation of Sol, 2nd Luis 8 Embers of Muaat, 3rd Matheus 7 Sardakk N'orr, 4th Guilherme 4 Barony of Letnev, 5th GabrielGodoy 2 Xxcha Kingdom |
+| **Game** | **Date** | **Category** | **Mode** | **Points** | **Players** | **Results** |
+| :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| 15 | 2026-06-05 | Twilight's Fall | Free-for-All | 10 | 3 | 8h10m, 1st Marcio 10 A Sickening Lurch, 2nd Luis 8 El Nen Janovet, 3rd Matheus 6 Il Na Viroset |
+| 14 | 2026-05-23 | Thunder's Edge | Free-for-All | 10 | 7 | 10h05m, 1st Matheus 10 Crimson Rebellion, 2nd Marcio 7 Arborec, 3rd Kendy 6 Emirates of Hacan, 4th Christopher 6 Universities of Jol-Nar, 5th Luis 5 Barony of Letnev, 6th Nana 5 Naaz-Rokha Alliance, 7th Bruno 3 Federation of Sol |
+| 13 | 2026-03-20 | Thunder's Edge | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Embers of Muaat, 2nd GabrielGodoy 8 Ral-Nel Consortium, 3rd Christopher 7 Federation of Sol, 4th Matheus 6 Titans of Ul, 5th PedroGodoy 5 Clan of Saar |
+| 12 | 2026-02-16 | Thunder's Edge | Free-for-All | 10 | 3 | 12h06m, 1st Luis 10 Ral-Nel Consortium, 2nd Christopher 9 Empyrean, 3rd Matheus 7 Deepwrought Scholarate |
+| 11 | 2025-12-20 | Thunder's Edge | Free-for-All | 10 | 5 | 9h52m, 1st Marcio 10 Yin Brotherhood, 2nd Luis 8 Sardakk N'orr, 3rd GabrielGodoy 8 Empyrean, 4th PedroGodoy 7 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
+| 10 | 2025-12-13 | Thunder's Edge | Free-for-All | 10 | 6 | 7h29m, 1st Luis 10 Emirates of Hacan, 2nd Marcio 6 Ral-Nel Consortium, 3rd PedroGodoy 5 Naaz-Rokha Alliance, 4th Alexandre 5 Universities of Jol-Nar, 5th Nathan 3 Clan of Saar, 6th GabrielGodoy 3 Council Keleres |
+| 9 | 2025-10-19 | Prophecy of Kings | Free-for-All | 10 | 6 | 9h09m, 1st Marcio 10 Naaz-Rokha Alliance, 2nd Nana 9 Yssaril Tribes, 3rd Luis 8 Argent Flight, 4th GabrielGodoy 8 Mentak Coalition, 5th Kendy 8 Ghosts of Creuss, 6th Alexandre 8 Federation of Sol |
+| 8 | 2025-09-14 | Prophecy of Kings | Free-for-All | 10 | 3 | 6h24m, 1st Luis 10 Naalu Collective, 2nd Torugo 8 Nomad, 3rd Marcio 7 Ghosts of Creuss |
+| 7 | 2025-05-02 | Prophecy of Kings | Free-for-All | 10 | 6 | 9h38m, 1st Marcio 10 Xxcha Kingdom, 2nd GabrielGodoy 9 Vuil'raith Cabal, 3rd Luis 8 Ghosts of Creuss, 4th PedroGodoy 5 Barony of Letnev, 5th Alexandre 4 Arborec, 6th Nathan 3 Federation of Sol |
+| 6 | 2025-04-19 | Prophecy of Kings | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Arborec, 2nd Marcio 7 Xxcha Kingdom, 3rd Kendy 6 Emirates of Hacan, 4th Alexandre 4 Vuil'raith Cabal, 5th Jota 2 Nekro Virus |
+| 5 | 2025-03-04 | Prophecy of Kings | Free-for-All | 10 | 5 | 9h43m, 1st Lucas 10 Embers of Muaat, 2nd Giovanna 9 Federation of Sol, 3rd Luis 8 Mahact Gene-Sorcerers, 4th Hiago 6 Xxcha Kingdom, 5th Luana 6 Empyrean |
+| 4 | 2024-12-22 | Prophecy of Kings | Free-for-All | 10 | 4 | 7h27m, 1st Alexandre 10 Federation of Sol, 2nd Douglas 9 Xxcha Kingdom, 3rd Luis 7 Clan of Saar, 4th Nathan 6 Federation of Sol |
+| 3 | 2024-10-19 | Prophecy of Kings | Free-for-All | 10 | 5 | 10h46m, 1st GabrielGodoy 10 Naalu Collective, 2nd Giovanna 9 Universities of Jol-Nar, 3rd Luis 7 Titans of Ul, 4th Jean 7 Xxcha Kingdom, 5th Felipe 5 Federation of Sol |
+| 2 | 2024-02-17 | Prophecy of Kings | Free-for-All | 10 | 5 | 8h54m, 1st Guilherme 10 L1z1x Mindnet, 2nd Alexandre 8 Universities of Jol-Nar, 3rd Nathan 8 Federation of Sol, 4th Luis 8 Xxcha Kingdom, 5th Luana 6 Yssaril Tribes |
+| 1 | 2023-12-23 | Prophecy of Kings | Free-for-All | 10 | 5 | 8h39m, 1st Alexandre 10 Federation of Sol, 2nd Luis 8 Embers of Muaat, 3rd Matheus 7 Sardakk N'orr, 4th Guilherme 4 Barony of Letnev, 5th GabrielGodoy 2 Xxcha Kingdom |
 
 [(Back to Top)](#)
 
