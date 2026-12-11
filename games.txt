@@ -1,9 +1,9 @@
-2026-06-05 free-for-all 10 8h10m
+2026-06-05 free-for-all 10 8h10m category=twilights-fall
 1st Marcio 10 A Sickening Lurch
 2nd Luis 8 El Nen Janovet
 3rd Matheus 6 Il Na Viroset
 
-2026-05-23 free-for-all 10 10h05m
+2026-05-23 free-for-all 10 10h05m category=thunders-edge
 1st Matheus 10 Crimson Rebellion
 2nd Marcio 7 Arborec
 3rd Kendy 6 Emirates of Hacan
@@ -12,26 +12,26 @@
 6th Nana 5 Naaz-Rokha Alliance
 7th Bruno 3 Federation of Sol
 
-2026-03-20 free-for-all 10 8h12m
+2026-03-20 free-for-all 10 8h12m category=thunders-edge
 1st Luis 10 Embers of Muaat
 2nd GabrielGodoy 8 Ral-Nel Consortium
 3rd Christopher 7 Federation of Sol
 4th Matheus 6 Titans of Ul
 5th PedroGodoy 5 Clan of Saar
 
-2026-02-16 free-for-all 10 12h06m
+2026-02-16 free-for-all 10 12h06m category=thunders-edge
 1st Luis 10 Ral-Nel Consortium
 2nd Christopher 9 Empyrean
 3rd Matheus 7 Deepwrought Scholarate
 
-2025-12-20 free-for-all 10 9h52m
+2025-12-20 free-for-all 10 9h52m category=thunders-edge
 1st Marcio 10 Yin Brotherhood
 2nd Luis 8 Sardakk N'orr
 3rd GabrielGodoy 8 Empyrean
 4th PedroGodoy 7 Vuil'raith Cabal
 5th Jota 2 Nekro Virus
 
-2025-12-13 free-for-all 10 7h29m
+2025-12-13 free-for-all 10 7h29m category=thunders-edge
 1st Luis 10 Emirates of Hacan
 2nd Marcio 6 Ral-Nel Consortium
 3rd PedroGodoy 5 Naaz-Rokha Alliance
@@ -39,7 +39,7 @@
 5th Nathan 3 Clan of Saar
 6th GabrielGodoy 3 Council Keleres
 
-2025-10-19 free-for-all 10 9h09m
+2025-10-19 free-for-all 10 9h09m category=prophecy-of-kings
 1st Marcio 10 Naaz-Rokha Alliance
 2nd Nana 9 Yssaril Tribes
 3rd Luis 8 Argent Flight
@@ -47,12 +47,12 @@
 5th Kendy 8 Ghosts of Creuss
 6th Alexandre 8 Federation of Sol
 
-2025-09-14 free-for-all 10 6h24m
+2025-09-14 free-for-all 10 6h24m category=prophecy-of-kings
 1st Luis 10 Naalu Collective
 2nd Torugo 8 Nomad
 3rd Marcio 7 Ghosts of Creuss
 
-2025-05-02 free-for-all 10 9h38m
+2025-05-02 free-for-all 10 9h38m category=prophecy-of-kings
 1st Marcio 10 Xxcha Kingdom
 2nd GabrielGodoy 9 Vuil'raith Cabal
 3rd Luis 8 Ghosts of Creuss
@@ -60,41 +60,41 @@
 5th Alexandre 4 Arborec
 6th Nathan 3 Federation of Sol
 
-2025-04-19 free-for-all 10 8h12m
+2025-04-19 free-for-all 10 8h12m category=prophecy-of-kings
 1st Luis 10 Arborec
 2nd Marcio 7 Xxcha Kingdom
 3rd Kendy 6 Emirates of Hacan
 4th Alexandre 4 Vuil'raith Cabal
 5th Jota 2 Nekro Virus
 
-2025-03-04 free-for-all 10 9h43m
+2025-03-04 free-for-all 10 9h43m category=prophecy-of-kings
 1st Lucas 10 Embers of Muaat
 2nd Giovanna 9 Federation of Sol
 3rd Luis 8 Mahact Gene-Sorcerers
 4th Hiago 6 Xxcha Kingdom
 5th Luana 6 Empyrean
 
-2024-12-22 free-for-all 10 7h27m
+2024-12-22 free-for-all 10 7h27m category=prophecy-of-kings
 1st Alexandre 10 Federation of Sol
 2nd Douglas 9 Xxcha Kingdom
 3rd Luis 7 Clan of Saar
 4th Nathan 6 Federation of Sol
 
-2024-10-19 free-for-all 10 10h46m
+2024-10-19 free-for-all 10 10h46m category=prophecy-of-kings
 1st GabrielGodoy 10 Naalu Collective
 2nd Giovanna 9 Universities of Jol-Nar
 3rd Luis 7 Titans of Ul
 4th Jean 7 Xxcha Kingdom
 5th Felipe 5 Federation of Sol
 
-2024-02-17 free-for-all 10 8h54m
+2024-02-17 free-for-all 10 8h54m category=prophecy-of-kings
 1st Guilherme 10 L1z1x Mindnet
 2nd Alexandre 8 Universities of Jol-Nar
 3rd Nathan 8 Federation of Sol
 4th Luis 8 Xxcha Kingdom
 5th Luana 6 Yssaril Tribes
 
-2023-12-23 free-for-all 10 8h39m
+2023-12-23 free-for-all 10 8h39m category=prophecy-of-kings
 1st Alexandre 10 Federation of Sol
 2nd Luis 8 Embers of Muaat
 3rd Matheus 7 Sardakk N'orr

@@ -14,14 +14,20 @@ jobs:
       run: gh repo clone luisguirc/ti4-echelon generator
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    - name: apply Twilight's Fall faction patch
+    - name: apply generator patches
       run: |
         git -C generator checkout f0b44eeedce6cf2c590ab5989567df459d83bf3c
         git -C generator apply ../patches/twilight-fall-factions.patch
+        git -C generator apply ../patches/game-categories.patch
     - name: configure generator build
       run: cd generator && mkdir -p build && cd build && cmake ..
     - name: build generator
       run: cd generator && cd build && make
+    - name: test categories and Twilight's Fall exclusion
+      run: |
+        g++ -std=c++17 -I generator/source tests/game-categories.cpp -lstdc++fs -o generator/build/bin/test-game-categories
+        ./generator/build/bin/test-game-categories
+        python3 tests/verify-statistics.py generator/build/bin/ti4-echelon
     - name: generate test leaderboard
       run: ./generator/build/bin/ti4-echelon --games games.txt --leaderboard test
     - name: cleanup generator
