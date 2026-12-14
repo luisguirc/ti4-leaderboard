@@ -37,8 +37,8 @@ Categories follow the saved TI Assistant expansion metadata, with the user's
 confirmation that Thunder's Edge starts on December 13, 2025:
 
 - **Prophecy of Kings: 9 games**, from December 23, 2023 through October 19, 2025.
-- **Thunder's Edge: 5 games**: December 13 and December 20, 2025; February 16,
-  March 20, and May 23, 2026.
+- **Thunder's Edge: 6 games**: December 13 and December 20, 2025; February 16,
+  March 20, May 23, and December 12, 2026.
 - **Twilight's Fall: 1 game**, June 5, 2026.
 
 Twilight's Fall takes precedence when its flag and Thunder's Edge are both
@@ -50,7 +50,7 @@ record because its full result was not recovered.
 
 Both GitHub workflows apply the generator patches, build the generator, then
 run the category parser tests and `tests/verify-statistics.py`. The latter
-generates the leaderboard twice: once with all 15 games and once without the
+generates the leaderboard twice: once with all 16 games and once without the
 Twilight's Fall game. It verifies identical player/faction summaries, rating
-and duration data, and all ten graph images, while retaining 15 entries in the
+and duration data, and all ten graph images, while retaining 16 entries in the
 complete Games table.

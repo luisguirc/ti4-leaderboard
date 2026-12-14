@@ -11,7 +11,7 @@ Os workflows usam o gerador `luisguirc/ti4-echelon` no commit
 `patches/twilight-fall-factions.patch` e `patches/game-categories.patch`.
 Ao gerar localmente, aplique ambos no checkout do gerador antes de compilar.
 As fontes e os critérios da importação mais recente
-estão em [imports/2026-12-11.md](imports/2026-12-11.md).
+estão em [imports/2026-12-13.md](imports/2026-12-13.md).
 
 Cada jogo tem um modo (free-for-all ou alliance) e uma categoria independente:
 Prophecy of Kings, Thunder's Edge ou Twilight's Fall. **Jogos de Twilight's Fall
