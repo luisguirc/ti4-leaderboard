@@ -4,9 +4,9 @@
 - [Games](#games)
 - [License](#license)
 
-Last updated 2026-12-11 22:49 UTC.
+Last updated 2026-12-14 01:23 UTC.
 
-Ratings, player and faction statistics, and graphs use 14 non-Twilight's Fall games. All 15 games are listed in the Games table.
+Ratings, player and faction statistics, and graphs use 15 non-Twilight's Fall games. All 16 games are listed in the Games table.
 
 # Players
 
@@ -21,17 +21,18 @@ Ratings, player and faction statistics, and graphs use 14 non-Twilight's Fall ga
 
 | **Player** | **Games** | **Curr. Rating** | **Avg Rating** | **Avg Pts.** | **Win Rate** | **1st Place** | **2nd Place** | **3rd Place** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Marcio | 7 | 1336 | 1216 | 8.14 | 40% | 43% (3) | 43% (3) | 14% (1) |
-| Luis | 14 | 1188 | 1143 | 8.36 | 26% | 36% (5) | 14% (2) | 36% (5) |
+| Marcio | 8 | 1159 | 1209 | 8.00 | 35% | 38% (3) | 38% (3) | 12% (1) |
+| Bia | 1 | 1171 | 1171 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
+| Luis | 15 | 1243 | 1150 | 8.33 | 24% | 33% (5) | 20% (3) | 33% (5) |
 | Lucas | 1 | 1107 | 1107 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
 | Giovanna | 2 | 1093 | 1075 | 9.00 | 0% | 0% (0) | 100% (2) | 0% (0) |
 | Nana | 2 | 1015 | 1067 | 7.00 | 0% | 0% (0) | 50% (1) | 0% (0) |
+| Matheus | 5 | 1176 | 1054 | 7.60 | 23% | 20% (1) | 0% (0) | 60% (3) |
 | Alexandre | 7 | 936 | 1053 | 7.00 | 21% | 29% (2) | 14% (1) | 0% (0) |
-| Christopher | 3 | 1082 | 1048 | 7.33 | 0% | 0% (0) | 33% (1) | 33% (1) |
+| Christopher | 4 | 1060 | 1051 | 7.50 | 0% | 0% (0) | 25% (1) | 25% (1) |
 | Douglas | 1 | 1047 | 1047 | 9.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
 | Kendy | 3 | 1096 | 1032 | 6.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
 | Torugo | 1 | 1029 | 1029 | 8.00 | 0% | 0% (0) | 100% (1) | 0% (0) |
-| Matheus | 4 | 1169 | 1023 | 7.50 | 29% | 25% (1) | 0% (0) | 50% (2) |
 | Guilherme | 2 | 1091 | 1022 | 7.00 | 42% | 50% (1) | 0% (0) | 0% (0) |
 | GabrielGodoy | 7 | 1067 | 1017 | 6.86 | 12% | 14% (1) | 29% (2) | 14% (1) |
 | PedroGodoy | 4 | 910 | 996 | 5.50 | 0% | 0% (0) | 0% (0) | 25% (1) |
@@ -83,12 +84,12 @@ Effective win rates are calculated relative to 6-player games.
 | **Faction** | **Games** | **Curr. Rating** | **Avg Rating** | **Avg Pts.** | **Win Rate** | **1st Place** | **2nd Place** | **3rd Place** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Crimson Rebellion | 1 | 1165 | 1165 | 10.00 | 117% | 100% (1) | 0% (0) | 0% (0) |
-| Embers of Muaat | 3 | 1210 | 1140 | 9.33 | 56% | 67% (2) | 33% (1) | 0% (0) |
 | Naalu Collective | 2 | 1160 | 1137 | 10.00 | 67% | 100% (2) | 0% (0) | 0% (0) |
 | Ral-Nel Consortium | 3 | 1153 | 1132 | 8.00 | 17% | 33% (1) | 67% (2) | 0% (0) |
 | L1z1x Mindnet | 1 | 1112 | 1112 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
+| Embers of Muaat | 4 | 1019 | 1109 | 8.75 | 42% | 50% (2) | 25% (1) | 0% (0) |
 | Emirates of Hacan | 3 | 1156 | 1103 | 7.33 | 33% | 33% (1) | 0% (0) | 67% (2) |
-| Yin Brotherhood | 1 | 1100 | 1100 | 10.00 | 83% | 100% (1) | 0% (0) | 0% (0) |
+| Yin Brotherhood | 2 | 1070 | 1085 | 9.00 | 42% | 50% (1) | 0% (0) | 50% (1) |
 | Universities of Jol-Nar | 4 | 1058 | 1071 | 7.00 | 0% | 0% (0) | 50% (2) | 0% (0) |
 | Arborec | 3 | 1116 | 1070 | 7.00 | 28% | 33% (1) | 33% (1) | 0% (0) |
 | Naaz-Rokha Alliance | 3 | 975 | 1070 | 6.67 | 33% | 33% (1) | 0% (0) | 33% (1) |
@@ -98,14 +99,14 @@ Effective win rates are calculated relative to 6-player games.
 | Mahact Gene-Sorcerers | 1 | 1003 | 1003 | 8.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
 | Vuil'raith Cabal | 3 | 974 | 993 | 6.67 | 0% | 0% (0) | 33% (1) | 0% (0) |
 | Titans of Ul | 2 | 955 | 984 | 6.50 | 0% | 0% (0) | 0% (0) | 50% (1) |
-| Ghosts of Creuss | 3 | 901 | 976 | 7.67 | 0% | 0% (0) | 0% (0) | 67% (2) |
+| Ghosts of Creuss | 4 | 994 | 980 | 7.75 | 0% | 0% (0) | 25% (1) | 50% (2) |
 | Mentak Coalition | 1 | 968 | 968 | 8.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
+| Empyrean | 4 | 1076 | 956 | 8.25 | 21% | 25% (1) | 25% (1) | 25% (1) |
 | Barony of Letnev | 3 | 952 | 956 | 4.67 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Yssaril Tribes | 2 | 1006 | 946 | 7.50 | 0% | 0% (0) | 50% (1) | 0% (0) |
 | Xxcha Kingdom | 7 | 1134 | 944 | 7.00 | 14% | 14% (1) | 29% (2) | 0% (0) |
 | Deepwrought Scholarate | 1 | 940 | 940 | 7.00 | 0% | 0% (0) | 0% (0) | 100% (1) |
-| Federation of Sol | 9 | 769 | 923 | 6.78 | 17% | 22% (2) | 11% (1) | 22% (2) |
-| Empyrean | 3 | 945 | 915 | 7.67 | 0% | 0% (0) | 33% (1) | 33% (1) |
+| Federation of Sol | 10 | 786 | 909 | 6.90 | 15% | 20% (2) | 10% (1) | 20% (2) |
 | Clan of Saar | 3 | 830 | 901 | 5.00 | 0% | 0% (0) | 0% (0) | 33% (1) |
 | Council Keleres | 1 | 878 | 878 | 3.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
 | Nekro Virus | 2 | 800 | 840 | 2.00 | 0% | 0% (0) | 0% (0) | 0% (0) |
@@ -152,6 +153,7 @@ Effective win rates are calculated relative to 6-player games.
 
 | **Game** | **Date** | **Category** | **Mode** | **Points** | **Players** | **Results** |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| 16 | 2026-12-12 | Thunder's Edge | Free-for-All | 10 | 5 | 6h30m, 1st Bia 10 Empyrean, 2nd Luis 8 Ghosts of Creuss, 3rd Matheus 8 Yin Brotherhood, 4th Christopher 8 Federation of Sol, 5th Marcio 7 Embers of Muaat |
 | 15 | 2026-06-05 | Twilight's Fall | Free-for-All | 10 | 3 | 8h10m, 1st Marcio 10 A Sickening Lurch, 2nd Luis 8 El Nen Janovet, 3rd Matheus 6 Il Na Viroset |
 | 14 | 2026-05-23 | Thunder's Edge | Free-for-All | 10 | 7 | 10h05m, 1st Matheus 10 Crimson Rebellion, 2nd Marcio 7 Arborec, 3rd Kendy 6 Emirates of Hacan, 4th Christopher 6 Universities of Jol-Nar, 5th Luis 5 Barony of Letnev, 6th Nana 5 Naaz-Rokha Alliance, 7th Bruno 3 Federation of Sol |
 | 13 | 2026-03-20 | Thunder's Edge | Free-for-All | 10 | 5 | 8h12m, 1st Luis 10 Embers of Muaat, 2nd GabrielGodoy 8 Ral-Nel Consortium, 3rd Christopher 7 Federation of Sol, 4th Matheus 6 Titans of Ul, 5th PedroGodoy 5 Clan of Saar |
