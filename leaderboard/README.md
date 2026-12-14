@@ -4,7 +4,7 @@
 - [Games](#games)
 - [License](#license)
 
-Last updated 2026-12-14 01:23 UTC.
+Last updated 2026-12-14 01:25 UTC.
 
 Ratings, player and faction statistics, and graphs use 15 non-Twilight's Fall games. All 16 games are listed in the Games table.
 
